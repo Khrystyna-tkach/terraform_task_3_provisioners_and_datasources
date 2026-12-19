@@ -15,14 +15,14 @@ variable "admin_username" {
 }
 
 variable "ssh_public_key_path" {
-    default = "~/.ssh/terraform_vm.pub"
+  default = "~/.ssh/terraform_vm.pub"
 }
 
 variable "ssh_private_key_path" {
-    default = "~/.ssh/terraform_vm"
+  default = "~/.ssh/terraform_vm"
 }
 
 variable "allowed_ssh_ip" {
-    type = string
+  type = string
 }
 

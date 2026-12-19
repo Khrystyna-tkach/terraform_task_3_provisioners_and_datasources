@@ -1,16 +1,16 @@
 data "azurerm_resource_group" "example" {
-    name = var.resource_group_name
+  name = var.resource_group_name
 }
 
 data "azurerm_virtual_network" "main" {
-    name                = azurerm_virtual_network.main.name
-    resource_group_name = data.azurerm_resource_group.example.name
+  name                = azurerm_virtual_network.main.name
+  resource_group_name = data.azurerm_resource_group.example.name
 }
 
 data "azurerm_subnet" "internal" {
-    name                 = azurerm_subnet.internal.name
-    resource_group_name  = data.azurerm_resource_group.example.name
-    virtual_network_name = data.azurerm_virtual_network.main.name
+  name                 = azurerm_subnet.internal.name
+  resource_group_name  = data.azurerm_resource_group.example.name
+  virtual_network_name = data.azurerm_virtual_network.main.name
 }
 
 data "azurerm_network_interface" "main" {
